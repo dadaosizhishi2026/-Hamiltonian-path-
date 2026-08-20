@@ -1,5 +1,9 @@
 # YUNSHAO Hamiltonian Path Datasets & Validator
 
+> **About · 关于作者** — Maintained by the discoverer of a special mathematical system (meta-structure framework). Every paper ships with its own evidence chain: data, code, and an independent validator. Nothing here asks you to trust; everything can be checked. / 由特殊数学体系的发现者维护。每篇论文自带完整证据链（数据、代码、独立验证器）。这里不要求你信任，一切皆可验证。
+
+
+
 云韶哈密顿路径数据集与验证器
 
 **This repository provides:** / 本仓库提供：
